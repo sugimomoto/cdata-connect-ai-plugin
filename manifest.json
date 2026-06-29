@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/en/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "manifestVersion": "devPreview",
+  "version": "1.0.7",
+  "id": "c65d2138-608a-4674-bc62-922945a9d6fa",
+  "packageName": "com.cdata.connectai.mcp",
+  "name": {
+    "short": "CData Connect AI v1.0.7",
+    "full": "CData Connect AI MCP Connector v1.0.7"
+  },
+  "description": {
+    "short": "CData Connect AI 経由でエンタープライズデータに接続します。",
+    "full": "CData Connect AI の MCP サーバーに接続し、Salesforce・kintone・Dynamics 365・データベースなど 300 以上のデータソースへのアクセスを Microsoft 365 Copilot Cowork に提供します。"
+  },
+  "accentColor": "#0066CC",
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "developer": {
+    "name": "CData Software Japan",
+    "websiteUrl": "https://jp.cdata.com/",
+    "privacyUrl": "https://jp.cdata.com/company/legal/privacy/",
+    "termsOfUseUrl": "https://jp.cdata.com/company/legal/terms/"
+  },
+  "agentConnectors": [
+    {
+      "id": "cdata-connect-ai",
+      "displayName": "CData Connect AI",
+      "description": "CData Connect AI の MCP サーバーを通じてエンタープライズデータソースへのリアルタイムアクセスを提供します。",
+      "toolSource": {
+        "remoteMcpServer": {
+          "mcpServerUrl": "https://mcp.cloud.cdata.com/mcp",
+          "authorization": {
+            "type": "OAuthPluginVault",
+            "referenceId": "{{REFERENCE_ID}}"
+          }
+        }
+      }
+    }
+  ]
+}
